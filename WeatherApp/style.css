@@ -1,0 +1,89 @@
+:root{
+    --card-width: 420px;
+}
+
+html,body{
+    height:100%;
+    margin:0;
+    padding:0;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:18px;
+    background-color:#fff;
+    padding:30px;
+    box-sizing:border-box;
+}
+
+h1{
+    margin:0;
+    font-size:40px;
+    text-align:center;
+}
+
+#weather-result{
+    width:var(--card-width);
+    min-height:140px;
+    padding:22px;
+    border-radius:12px;
+    background-size:cover;
+    background-position:center;
+    color:#fff;
+    box-shadow:0 8px 20px rgba(0,0,0,0.12);
+    display:none;
+    text-align:left;
+    align-self:center;
+}
+
+#weather-result h2{
+    margin:0 0 12px 0;
+    font-size:26px;
+    text-shadow:0 2px 6px rgba(0,0,0,0.45);
+}
+
+#weather-result p{
+    margin:6px 0;
+    font-size:18px;
+    text-shadow:0 1px 4px rgba(0,0,0,0.45);
+}
+
+#weather-form{
+    width:var(--card-width);
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    background-color:#fde6cc;
+    padding:16px;
+    border-radius:10px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+
+#weather-form input,
+#weather-form button{
+    padding:10px;
+    border-radius:6px;
+    border:1px solid #d6d6d6;
+    font-size:16px;
+    box-sizing:border-box;
+}
+
+#weather-form button{
+    background:#ff944d;
+    color:#fff;
+    font-weight:700;
+    cursor:pointer;
+    border:none;
+}
+
+#weather-form button:hover{
+    background:#ff7f24;
+}
+
+@media (max-width:480px){
+    :root{ --card-width: 320px; }
+    h1{ font-size:28px; }
+}

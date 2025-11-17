@@ -1,0 +1,118 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3f3f3;
+}
+
+#container {
+    width: 80%;
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.search-box input {
+    padding: 12px;
+    width: 30%;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 12px 20px;
+    border: none;
+    background: #007bff;
+    color: white;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background-color: #0056b3;
+}
+
+.results {
+    margin-top: 30px;
+}
+
+.job-card {
+    background: #f7f7f7;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+}
+
+.job-card h3 {
+    margin: 0;
+}
+
+.job-card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: #28a745;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.job-card a:hover {
+    background: #1e7e34;
+}
+
+#loader {
+    display: none;
+    margin: 30px auto;
+    border: 6px solid #ddd;
+    border-top: 6px solid #007bff;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.toggle-btn {
+    margin-top: 10px;
+    color: #007bff;
+    cursor: pointer;
+    font-size: 15px;
+    display: inline-block;
+}
+
+.job-desc {
+    max-height: 0;
+    overflow: hidden;
+    background: #fff;
+    margin-top: 10px;
+    padding: 0 10px;
+    border-left: 3px solid #007bff;
+    transition: max-height 0.4s ease, padding 0.3s ease;
+}
+
+.job-card.open .job-desc {
+    max-height: 300px;
+    padding: 10px;
+}
